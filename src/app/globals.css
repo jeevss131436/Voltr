@@ -1,5 +1,18 @@
 @import "tailwindcss";
 
+/* Design tokens. See docs/UI_UX_SPEC.md section 9. */
 @theme inline {
   --font-sans: var(--font-geist-sans);
+
+  --color-surface: #ffffff;
+  --color-muted: #52525b;
+  --color-line: #d4d4d8;
+  --color-accent: #1d4ed8;
+  --color-neutral-soft: #f4f4f5;
+  --color-positive: #166534;
+  --color-positive-soft: #dcfce7;
+  --color-negative: #991b1b;
+  --color-negative-soft: #fee2e2;
+  --color-warning: #854d0e;
+  --color-warning-soft: #fef9c3;
 }

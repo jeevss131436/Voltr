@@ -42,7 +42,7 @@ Recommended mobile behavior:
 - Touch targets large enough for normal use.
 - Navigation action prominent in station details.
 
-The exact interaction pattern can be chosen during implementation, but it must be intentional and documented.
+**Chosen pattern:** below 768 px wide, a two-button switcher shows either the map (the default) or the list. Station details replace the list in the same area, with a "Back to results" control. At 768 px and wider, the list and map sit side by side.
 
 ## 3. Main screen regions
 

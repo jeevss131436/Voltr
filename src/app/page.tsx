@@ -1,8 +1,18 @@
+import { AppShell } from "@/components/layout/AppShell";
+import { sampleChargers } from "@/lib/fixtures/sample-chargers";
+
 export default function Home() {
+  // Sample stations are for development only. Production must never show them.
+  const isSample = process.env.NODE_ENV === "development";
+
   return (
-    <main className="flex flex-1 flex-col items-center justify-center gap-2 p-6 text-center">
-      <h1 className="text-3xl font-semibold tracking-tight">Voltr</h1>
-      <p className="text-zinc-600">Charger search is not built yet.</p>
-    </main>
+    <AppShell
+      isSample={isSample}
+      initialResults={
+        isSample
+          ? { status: "success", chargers: sampleChargers }
+          : { status: "not-connected" }
+      }
+    />
   );
 }

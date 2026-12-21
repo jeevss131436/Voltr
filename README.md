@@ -6,7 +6,7 @@ Voltr is an open-source electric-vehicle charging station finder. It helps drive
 
 The initial release focuses on charger discovery in a clean, map-first interface. Voltr is designed to be useful across geographic regions, with the Washington, DC metropolitan area serving as the initial development and testing region.
 
-> **Project status:** Early development. The documentation and project scaffold are in place; charger search has not been built yet, and the features below describe the planned MVP. Features, data coverage, and operational behavior may change. Do not rely on Voltr as the sole source of truth when planning a trip or deciding whether a charger is available.
+> **Project status:** Early development. The interface layout exists and runs on made-up sample data in development. The map, live charger data, search and filters have not been built yet, so the features below describe the planned MVP. Features, data coverage, and operational behavior may change. Do not rely on Voltr as the sole source of truth when planning a trip or deciding whether a charger is available.
 
 ## What Voltr does
 
@@ -86,12 +86,11 @@ Open [http://localhost:3000](http://localhost:3000).
 |---|---|
 | `npm run dev` | Start the development server |
 | `npm run lint` | Run ESLint |
+| `npm test` | Run unit and component tests |
 | `npm run typecheck` | Generate route types and run TypeScript |
 | `npm run format` | Format code with Prettier |
 | `npm run build` | Create a production build |
 | `npm start` | Serve the production build |
-
-There is no test script yet; tests arrive with the first logic that needs them.
 
 ## Configuration
 

@@ -120,6 +120,18 @@ This document records important decisions and their rationale. It is intentional
 - Data model should not add speculative battery fields.
 - Revisit after charger discovery is complete and reliable.
 
+## ADR-010: Show distances in miles
+
+**Status:** Accepted
+
+**Decision:** Display distances in miles. Calculations and API values stay in kilometers.
+
+**Context:** The initial test region is the Washington, DC area.
+
+**Consequences:**
+- Conversion happens only in presentation formatting.
+- There is no unit preference setting in the MVP.
+
 ## Open decisions
 
 These are not settled. The values are proposals; confirm one, then move it into an ADR and the owning document.
@@ -129,7 +141,6 @@ These are not settled. The values are proposals; confirm one, then move it into 
 | Search radius | 10 km default, 50 km maximum | API_SPEC |
 | Result count | 50 default, 100 maximum | API_SPEC |
 | Power filter thresholds | Any, 50+ kW, 150+ kW | UI_UX_SPEC |
-| Displayed distance unit | Miles (calculations stay in km) | PRODUCT_SPEC |
 | HTTP status for `UPSTREAM_RATE_LIMITED` | 503, retryable (429 is reserved for Voltr's own limit) | API_SPEC |
 | License | MIT, pending owner confirmation and a `LICENSE` file | README |
 

@@ -225,7 +225,7 @@ The application is not restricted to the DC region. It should accept coordinates
 
 The DC metropolitan area is the initial development and manual QA region because it offers a manageable, familiar area for testing. The default map center may use a DC-area coordinate, but the application must not hardcode DC into API logic, filters, or data models.
 
-Use a consistent internal distance unit (kilometers are recommended for API/domain calculations) and format for display based on the user's selected or inferred locale only if that behavior is explicitly implemented. For the first release, a simple consistent display preference may be selected and documented.
+Use a consistent internal distance unit (kilometers are recommended for API/domain calculations) and format for display based on the user's selected or inferred locale only if that behavior is explicitly implemented. The first release displays miles (ADR-010 in [DECISIONS](DECISIONS.md)).
 
 ## 9. Product success criteria
 
