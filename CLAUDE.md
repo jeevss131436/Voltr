@@ -1,5 +1,7 @@
 # CLAUDE.md — Voltr Engineering Guide
 
+@AGENTS.md
+
 This file defines project-specific instructions for AI coding assistants and contributors. It is a working engineering contract, not a substitute for the detailed specifications in `docs/`.
 
 ## 1. Product context

@@ -6,7 +6,7 @@ Voltr is an open-source electric-vehicle charging station finder. It helps drive
 
 The initial release focuses on charger discovery in a clean, map-first interface. Voltr is designed to be useful across geographic regions, with the Washington, DC metropolitan area serving as the initial development and testing region.
 
-> **Project status:** Early development. The documentation is in place; the application has not been built yet, and the features below describe the planned MVP. Features, data coverage, and operational behavior may change. Do not rely on Voltr as the sole source of truth when planning a trip or deciding whether a charger is available.
+> **Project status:** Early development. The documentation and project scaffold are in place; charger search has not been built yet, and the features below describe the planned MVP. Features, data coverage, and operational behavior may change. Do not rely on Voltr as the sole source of truth when planning a trip or deciding whether a charger is available.
 
 ## What Voltr does
 
@@ -52,8 +52,8 @@ The initial architecture is a modular Next.js application. Next.js Route Handler
 
 ### Prerequisites
 
-- Node.js LTS (use the version specified in `.nvmrc` or `package.json`, once added).
-- npm (or the package manager selected by the repository).
+- Node.js 22 or newer (see `.nvmrc`).
+- npm.
 - An Open Charge Map API key for live charger data.
 
 ### Setup
@@ -80,7 +80,18 @@ npm run dev
 
 Open [http://localhost:3000](http://localhost:3000).
 
-> Exact scripts and environment-variable names should match the implementation. If the repository currently uses different names, update this section when the application scaffold is committed.
+### Scripts
+
+| Command | Purpose |
+|---|---|
+| `npm run dev` | Start the development server |
+| `npm run lint` | Run ESLint |
+| `npm run typecheck` | Generate route types and run TypeScript |
+| `npm run format` | Format code with Prettier |
+| `npm run build` | Create a production build |
+| `npm start` | Serve the production build |
+
+There is no test script yet; tests arrive with the first logic that needs them.
 
 ## Configuration
 
